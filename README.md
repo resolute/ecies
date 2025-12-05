@@ -1,4 +1,4 @@
-ECIES
+# ECIES
 
 This repo is an implementation of Elliptic Curve Integrated Encryption Scheme (ECIES), a hybrid
 encryption method that combines the efficiency of symmetric encryption with the key exchange
@@ -14,7 +14,7 @@ To generate a public/private key pair for encryption and decryption, run the fol
 npm run generate-key-pair
 ```
 
-This will create two files: `privateJwk.json` and `publicJwk.json` in the `demo` directory.
+This will create two files: `privateJwk.json` and `publicJwk.json` in the `demo/` directory.
 
 Share the public key (`publicJwk.json`) with anyone who needs to send you encrypted messages, while
 keeping the private key (`privateJwk.json`) secure and confidential. Data encrypted with the public
