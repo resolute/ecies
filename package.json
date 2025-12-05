@@ -1,0 +1,21 @@
+{
+  "name": "ecies",
+  "version": "1.0.0",
+  "description": "Implementation of Elliptic Curve Integrated Encryption Scheme (ECIES) Encryption (ECDH + AES-GCM)",
+  "type": "module",
+  "engines": {
+    "node": ">24.0.0"
+  },
+  "scripts": {
+    "generate-key-pair": "cd demo && node generate-key-pair.ts",
+    "demo:generate-original-data": "cd demo && node generate-original-data.ts",
+    "demo:trivial": "cd demo && node trivial.ts",
+    "demo:encrypt": "cd demo && node encrypt.ts",
+    "demo:decrypt": "cd demo && node decrypt.ts",
+    "demo:clean": "cd demo && rm -rf data",
+    "demo": "npm run demo:trivial && npm run demo:generate-original-data && npm run demo:encrypt && npm run demo:decrypt"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1"
+  }
+}
